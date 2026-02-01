@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom"; // Import useNavigate
 import "./ValentineApp.css";
 
 const ValentineApp = () => {
-  const [response, setResponse] = useState(null);
+ // const [response, setResponse] = useState(null);
   const [maybeClickedCount, setMaybeClickedCount] = useState(0); // Track number of "Maybe next time" clicks
   const navigate = useNavigate(); // Initialize useNavigate for navigation
 
